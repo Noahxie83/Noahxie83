@@ -1,0 +1,50 @@
+name: Observatory Profile Animations
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "README.md"
+      - "scripts/generate_stats.py"
+      - ".github/workflows/profile-animations.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  build-assets:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate Contribution Snake (Dark & Light)
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake-light.svg?palette=github-light&color_snake=#0B5FFF&color_dots=#ebedf0,#cfe0ff,#7aa7ff,#3b82f6,#0B5FFF
+            dist/snake-dark.svg?palette=github-dark&color_snake=#38BDF8&color_dots=#161b22,#0e4429,#0c6b7a,#0ea5e9,#38BDF8
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate Observatory Telemetry SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/generate_stats.py --user "${{ github.repository_owner }}" --out-dir dist
+
+      - name: Publish generated SVGs to isolated output branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+          commit_message: "chore(profile): refresh observatory animations and telemetry"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="68" viewBox="0 0 960 68" role="img" aria-label="Visual Study Notes Footer">
+  <defs>
+    <linearGradient id="wave-l1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0B5FFF" stop-opacity="0.06"/>
+      <stop offset="50%" stop-color="#0B5FFF" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#9A7432" stop-opacity="0.08"/>
+    </linearGradient>
+    <linearGradient id="wave-l2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9A7432" stop-opacity="0.06"/>
+      <stop offset="50%" stop-color="#0D6E78" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#0B5FFF" stop-opacity="0.06"/>
+    </linearGradient>
+    <clipPath id="footer-clip-l">
+      <rect x="0" y="0" width="960" height="68" rx="12"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#footer-clip-l)">
+    <rect x="0" y="0" width="960" height="68" fill="#F4F6FA"/>
+    <g>
+      <path d="M 0,34 Q 120,16 240,34 T 480,34 T 720,34 T 960,34 T 1200,34 T 1440,34" fill="none" stroke="url(#wave-l1)" stroke-width="1.4">
+        <animateTransform attributeName="transform" type="translate" from="0 0" to="-480 0" dur="10s" repeatCount="indefinite"/>
+      </path>
+      <path d="M 0,40 Q 120,56 240,40 T 480,40 T 720,40 T 960,40 T 1200,40 T 1440,40" fill="none" stroke="url(#wave-l2)" stroke-width="1.1">
+        <animateTransform attributeName="transform" type="translate" from="-480 0" to="0 0" dur="14s" repeatCount="indefinite"/>
+      </path>
+    </g>
+    <text x="480" y="56" text-anchor="middle" fill="#57606A" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" letter-spacing="0.16em">
+      VISUAL STUDY NOTES  ·  NOAHXIE.COM  ·  XI'AN, CHINA
+    </text>
+  </g>
+</svg>
