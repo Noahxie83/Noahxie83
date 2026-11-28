@@ -44,7 +44,7 @@ active_tracks:
 ### 📰 News
 
 - **`2026-11`** · Shipped **[LexiBridge v1.5.0](https://github.com/Noahxie83/zotero-lexibridge/releases/tag/v1.5.0)** (PDF/EPUB/snapshot support, BYOK & Ollama context lookup) and **[Staged Paper Reading v2.2.1](https://github.com/Noahxie83/staged-paper-reading/releases/tag/v2.2.1)** (3-tier modes & `R01–R12` deterministic validation).
-- **`2026-11`** · Open-sourced **[Training Monitor](https://github.com/Noahxie83/training-monitor)**, a cross-platform desktop telemetry workstation for SSH/WSL ML training with multi-GPU idle auto-start.
+- **`2026-11`** · Shipped **[Training Monitor v0.1.0](https://github.com/Noahxie83/training-monitor/releases/tag/v0.1.0)** (Windows / macOS / Linux installers), a cross-platform desktop telemetry workstation for SSH/WSL ML training with multi-GPU idle auto-start.
 - **`2026-10`** · **[LexiBridge](https://github.com/Noahxie83/zotero-lexibridge)** listed in the upstream Zotero Add-ons Registry ([`syt2/zotero-addons-scraper#274`](https://github.com/syt2/zotero-addons-scraper/pull/274) merged).
 
 ---
@@ -71,7 +71,7 @@ active_tracks:
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Noahxie83/training-monitor"><strong>🖥️ Training Monitor</strong></a>
-      &nbsp;<code>Desktop App</code><br/>
+      &nbsp;<img src="https://img.shields.io/github/v/release/Noahxie83/training-monitor?style=flat-square&color=2563EB&label=" alt="Training Monitor Latest Release" align="absmiddle"/><br/>
       <sub>Cross-platform, local-first telemetry workstation for SSH, WSL, and local ML/DL training — zero-daemon probing, live Loss/LR/GPU curves, SQLite FTS5 log search, multi-GPU idle auto-start queue, and proactive alerts.</sub><br/><br/>
       <code>Electron</code> · <code>React</code> · <code>TypeScript</code> · <code>Python</code>
     </td>
