@@ -1,9 +1,9 @@
 <div align="center">
   <a href="https://noahxie.com">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/banner-observatory-dark.png">
-      <source media="(prefers-color-scheme: light)" srcset="assets/banner-observatory-light.png">
-      <img alt="Noah Xie (谢子诺) — Diffusion & Flow Models, Image Inverse Problems & AI Agents. XJTU CS Undergraduate guided by Prof. Xiangyong Cao." src="assets/banner-observatory-light.png" width="100%">
+      <source media="(prefers-color-scheme: dark)" srcset="assets/banner-observatory-dark.webp">
+      <source media="(prefers-color-scheme: light)" srcset="assets/banner-observatory-light.webp">
+      <img alt="Noah Xie (谢子诺) — Diffusion & Flow Models, Image Inverse Problems & AI Agents. XJTU CS Undergraduate guided by Prof. Xiangyong Cao." src="assets/banner-observatory-light.webp" width="100%">
     </picture>
   </a>
 
@@ -28,24 +28,24 @@
 
 ### 🔭 Observatory & Research Focus
 
-Hi, I'm **Zinuo Xie (Noah Xie / 谢子诺)** — a second-year undergraduate in **Computer Science and Technology** at **Xi'an Jiaotong University (XJTU)**, studying under the guidance of **[Prof. Xiangyong Cao (曹相湧)](https://gr.xjtu.edu.cn/caoxiangyong/)**.
+Hi, I'm **Zinuo Xie (Noah Xie / 谢子诺)** — an undergraduate in **Computer Science and Technology** at **Xi'an Jiaotong University (XJTU)**, studying under the guidance of **[Prof. Xiangyong Cao (曹相湧)](https://gr.xjtu.edu.cn/caoxiangyong/)**.
 
-My work centers on **continuous-time generative dynamics** (*Diffusion Models, Score SDEs, Flow Matching, Rectified Flow*) and **zero-shot image inverse problems** (*HDPS, FlowDPS, FlowLPS, FLAIR*), while exploring **Generative AI & AI Agents**. I favor first-principles mathematical derivation paired with controlled large-scale reproduction audits and clean open-source research tooling — all documented on my personal site **[Visual Study Notes (noahxie.com)](https://noahxie.com)**.
+My work centers on **continuous-time generative dynamics** (*Diffusion Models, Score SDEs, Flow Matching, Rectified Flow*) and **zero-shot image inverse problems** (*HDPS, FlowDPS, FlowLPS, FLAIR*), alongside **Generative AI & AI Agents**. I favor first-principles mathematical derivation paired with controlled reproduction audits and open-source research tooling — documented on **[Visual Study Notes (noahxie.com)](https://noahxie.com)**.
 
 ```yaml
-observatory:
-  researcher: "Zinuo Xie (Noah Xie · 谢子诺)"
-  affiliation: "Xi'an Jiaotong University · CS & Technology (B.S. Year 2)"
-  mentor: "Prof. Xiangyong Cao (曹相湧)"
-  focus:
-    primary:   ["Diffusion & Flow Models", "Zero-Shot Image Inverse Problems"]
-    secondary: ["Generative AI", "AI Agents"]
-  active_tracks:
+active_tracks:
+  research:
     - "SD3 Medium Inverse-Problem Audits (HDPS / FlowDPS / FLAIR)"
     - "CIFAR-10 Generative Dynamics Baselines (OT-CFM / 2-Reflow / VP-SDE)"
-    - "Research Tooling (LexiBridge · Training Monitor · Staged Paper Reading)"
-  personal_website: "https://noahxie.com"
+  tooling:
+    - "LexiBridge (Zotero 10) · Training Monitor · Staged Paper Reading"
 ```
+
+### 📰 News
+
+- **`2026-11`** · Shipped **[LexiBridge v1.5.0](https://github.com/Noahxie83/zotero-lexibridge/releases/tag/v1.5.0)** (PDF/EPUB/snapshot support, BYOK & Ollama context lookup) and **[Staged Paper Reading v2.2.1](https://github.com/Noahxie83/staged-paper-reading/releases/tag/v2.2.1)** (3-tier modes & `R01–R12` deterministic validation).
+- **`2026-11`** · Open-sourced **[Training Monitor](https://github.com/Noahxie83/training-monitor)**, a cross-platform desktop telemetry workstation for SSH/WSL ML training with multi-GPU idle auto-start.
+- **`2026-10`** · **[LexiBridge](https://github.com/Noahxie83/zotero-lexibridge)** listed in the upstream Zotero Add-ons Registry ([`syt2/zotero-addons-scraper#274`](https://github.com/syt2/zotero-addons-scraper/pull/274) merged).
 
 ---
 
@@ -63,23 +63,23 @@ observatory:
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Noahxie83/zotero-lexibridge"><strong>🌉 LexiBridge · 词译桥</strong></a>
-      &nbsp;<img src="https://img.shields.io/github/stars/Noahxie83/zotero-lexibridge?style=flat-square&color=0D6E78&label=%E2%98%85" alt="LexiBridge Stars" align="absmiddle"/><br/>
-      <sub>Zotero 10.0 PDF reader plugin bridging offline local dictionaries (MDX/MDD, StarDict, DSL) with opt-in online translation, federated lookup &amp; Anki export. Listed in upstream Zotero Add-ons Registry (<a href="https://github.com/syt2/zotero-addons-scraper/pull/274">PR #274</a>).</sub><br/><br/>
-      <code>JavaScript</code> · <code>Zotero 10.0</code> · <a href="https://noahxie83.github.io/zotero-lexibridge/"><strong>Live Demo ↗</strong></a>
+      &nbsp;<img src="https://img.shields.io/github/v/release/Noahxie83/zotero-lexibridge?style=flat-square&color=0D6E78&label=" alt="LexiBridge Latest Release" align="absmiddle"/><br/>
+      <sub>Zotero 10 lookup, translation &amp; AI context plugin for PDF, EPUB, and webpage snapshots — bridging offline local dictionaries (MDX/MDD, StarDict, DSL) with opt-in online translation and BYOK/Ollama. Listed in Zotero Add-ons Registry (<a href="https://github.com/syt2/zotero-addons-scraper/pull/274">PR #274</a>).</sub><br/><br/>
+      <code>JavaScript</code> · <code>Zotero 10</code> · <a href="https://noahxie83.github.io/zotero-lexibridge/lexibridge/"><strong>Live Demo ↗</strong></a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Noahxie83/training-monitor"><strong>🖥️ Training Monitor</strong></a>
       &nbsp;<code>Desktop App</code><br/>
-      <sub>Windows desktop monitor for remote SSH (Linux) and local WSL training jobs — read-only <code>/proc</code> &amp; checkpoint attribution, real-time GPU telemetry, resumable SQLite-cached log consoles, and GPU-idle <code>tmux</code> auto-launch.</sub><br/><br/>
+      <sub>Cross-platform, local-first telemetry workstation for SSH, WSL, and local ML/DL training — zero-daemon probing, live Loss/LR/GPU curves, SQLite FTS5 log search, multi-GPU idle auto-start queue, and proactive alerts.</sub><br/><br/>
       <code>Electron</code> · <code>React</code> · <code>TypeScript</code> · <code>Python</code>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Noahxie83/staged-paper-reading"><strong>📑 Staged Paper Reading</strong></a>
-      &nbsp;<code>Agent Skill</code><br/>
-      <sub>Modular 4-stage AI agent workflow for reading model &amp; algorithm papers: abstract/conclusion pass, notation tables, on-demand figure &amp; formula derivations, and cumulative Markdown notes. Adapted from Academic Research Skills (MIT).</sub><br/><br/>
-      <code>AI Agents</code> · <code>Research Workflow</code> · <code>Markdown</code>
+      &nbsp;<img src="https://img.shields.io/github/v/release/Noahxie83/staged-paper-reading?style=flat-square&color=0B5FFF&label=" alt="Staged Paper Reading Latest Release" align="absmiddle"/><br/>
+      <sub>Staged AI agent workflow for reading model &amp; algorithm papers — Quick / Standard / Full-Auto modes, arXiv <code>.tex</code> source-first verification, full Algorithm walkthroughs, cumulative Markdown notes, and <code>R01–R12</code> deterministic checks.</sub><br/><br/>
+      <code>AI Agents</code> · <code>Python</code> · <code>Research Workflow</code>
     </td>
   </tr>
 </table>
@@ -139,7 +139,7 @@ observatory:
 
 <br/>
 
-你好，我是 **谢子诺（Zinuo Xie / Noah Xie）**，西安交通大学计算机科学与技术专业本科二年级在读，目前跟随 **[曹相湧老师](https://gr.xjtu.edu.cn/caoxiangyong/)** 开展科研学习。
+你好，我是 **谢子诺（Zinuo Xie / Noah Xie）**，西安交通大学计算机科学与技术专业本科生，目前跟随 **[曹相湧老师](https://gr.xjtu.edu.cn/caoxiangyong/)** 开展科研学习。
 
 - **研究方向**：以**视觉生成动力学**（扩散模型、Score SDE、Flow Matching、Rectified Flow）与**免重训练图像逆问题**（HDPS、FlowDPS、FlowLPS、FLAIR）为主线，同时关注**生成式 AI 与 AI Agent**。
 - **方法与实践**：注重“第一性原理推导 + 大规模受控复现审计”，并开发服务科研与阅读流程的开源工具（[LexiBridge 词译桥](https://github.com/Noahxie83/zotero-lexibridge)、[Training Monitor](https://github.com/Noahxie83/training-monitor)、[Staged Paper Reading](https://github.com/Noahxie83/staged-paper-reading) 与 [Learning 档案库](https://github.com/Noahxie83/Learning)）。

@@ -105,6 +105,25 @@ def count_repo_commits_rest(owner: str, repo: str, token: str | None) -> int:
     return len(data)
 
 
+def count_repo_releases(owner: str, repo: str, token: str | None) -> int:
+    """Count published GitHub releases for a repository."""
+    total = 0
+    page = 1
+    while page <= 10:
+        url = f"https://api.github.com/repos/{owner}/{repo}/releases?per_page=100&page={page}"
+        try:
+            data, _ = api_request(url, token)
+        except urllib.error.HTTPError:
+            break
+        if not isinstance(data, list) or not data:
+            break
+        total += sum(1 for rel in data if not rel.get("draft"))
+        if len(data) < 100:
+            break
+        page += 1
+    return total
+
+
 def compute_streaks(weeks: list[dict[str, Any]]) -> tuple[int, int]:
     days = [d for w in weeks for d in w.get("contributionDays", [])]
     active_days = sum(1 for d in days if d.get("contributionCount", 0) > 0)
@@ -131,6 +150,14 @@ def fetch_metrics(username: str, token: str | None) -> dict[str, Any]:
     total_stars = sum(int(r.get("stargazers_count", 0)) for r in own_repos)
     followers = int(user_data.get("followers", 0))
     public_repos = int(user_data.get("public_repos", len(repos_data)))
+
+    total_releases = 0
+    released_repos = 0
+    for r in own_repos:
+        rel_count = count_repo_releases(username, r["name"], token)
+        if rel_count > 0:
+            total_releases += rel_count
+            released_repos += 1
 
     lang_bytes: dict[str, int] = {}
     has_notebooks = False
@@ -224,9 +251,24 @@ def fetch_metrics(username: str, token: str | None) -> dict[str, Any]:
 
     metric_1_label = "CONTRIBUTIONS (1Y)" if token else "COMMITS (OWN REPOS)"
     metric_2_label = "ORIGINAL REPOS"
-    metric_3_label = "TOTAL STARS"
 
-    stars_sub = f"{followers} followers · {prs_total} PRs" if prs_total is not None else f"{followers} followers"
+    if total_stars >= 50:
+        metric_3_label = "TOTAL STARS"
+        metric_3_value = f"{total_stars:,}"
+        metric_3_sub = (
+            f"{total_releases} releases · {prs_total} PRs"
+            if prs_total is not None
+            else f"{total_releases} releases · {followers} followers"
+        )
+    else:
+        metric_3_label = "RELEASES SHIPPED"
+        metric_3_value = f"{total_releases:,}"
+        tool_word = "tool" if released_repos == 1 else "tools"
+        metric_3_sub = (
+            f"Across {released_repos} {tool_word} · {prs_total} PRs"
+            if prs_total is not None
+            else f"Across {released_repos} open-source {tool_word}"
+        )
 
     return {
         "username": username,
@@ -234,7 +276,7 @@ def fetch_metrics(username: str, token: str | None) -> dict[str, Any]:
         "tiles": [
             (metric_1_label, f"{contributions_1y:,}", "Continuous study & shipping"),
             (metric_2_label, str(len(own_repos)), f"{public_repos} public incl. forks"),
-            (metric_3_label, str(total_stars), stars_sub),
+            (metric_3_label, metric_3_value, metric_3_sub),
             (metric_4_label, metric_4_value, metric_4_sub),
         ],
         "languages": top_langs,
