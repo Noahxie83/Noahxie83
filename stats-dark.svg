@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="206" viewBox="0 0 960 206" role="img" aria-label="GitHub Telemetry and Language Distribution for Noahxie83">
+  <title>Noahxie83 — Observatory GitHub Telemetry</title>
+  <defs>
+    <clipPath id="lang-bar-clip-dark">
+      <rect x="508.0" y="66.0" width="424.0" height="11.0" rx="5.5"/>
+    </clipPath>
+    <linearGradient id="bar-shimmer-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer card -->
+  <rect x="1" y="1" width="958" height="204" rx="14" fill="#0B1017" stroke="#212936" stroke-width="1.15"/>
+
+  <!-- Vertical divider between left & right panels -->
+  <line x1="478" y1="22" x2="478" y2="184" stroke="#212936" stroke-width="1" stroke-dasharray="3 4"/>
+
+  <!-- Left panel header -->
+  <g transform="translate(24, 34)">
+    <circle cx="5" cy="-4" r="3.5" fill="#38BDF8">
+      <animate attributeName="opacity" values="1;0.4;1" dur="2.6s" repeatCount="indefinite"/>
+    </circle>
+    <text x="16" y="0" fill="#F0F6FC" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="12" font-weight="700" letter-spacing="0.08em">GITHUB TELEMETRY</text>
+    <text x="424" y="0" text-anchor="end" fill="#8B949E" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" letter-spacing="0.06em">@Noahxie83 · 2026-12-05 UTC</text>
+  </g>
+
+  <!-- Left 2x2 metric tiles -->
+    <g transform="translate(24, 54)">
+      <rect width="206" height="60" rx="10" fill="#111824" stroke="#1D2635" stroke-width="1"/>
+      <rect x="0" y="12" width="3" height="36" rx="1.5" fill="#2F81F7" opacity="0.92"/>
+      <text x="14" y="21" fill="#8B949E" font-family="'JetBrains Mono', Consolas, monospace" font-size="9.5" letter-spacing="0.08em">CONTRIBUTIONS (1Y)</text>
+      <text x="14" y="42" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="19.5" font-weight="700">3,761</text>
+      <text x="14" y="54" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="9.8">Continuous study &amp; shipping</text>
+    </g>
+    <g transform="translate(242, 54)">
+      <rect width="206" height="60" rx="10" fill="#111824" stroke="#1D2635" stroke-width="1"/>
+      <rect x="0" y="12" width="3" height="36" rx="1.5" fill="#38BDF8" opacity="0.92"/>
+      <text x="14" y="21" fill="#8B949E" font-family="'JetBrains Mono', Consolas, monospace" font-size="9.5" letter-spacing="0.08em">ORIGINAL REPOS</text>
+      <text x="14" y="42" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="19.5" font-weight="700">5</text>
+      <text x="14" y="54" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="9.8">7 public incl. forks</text>
+    </g>
+    <g transform="translate(24, 126)">
+      <rect width="206" height="60" rx="10" fill="#111824" stroke="#1D2635" stroke-width="1"/>
+      <rect x="0" y="12" width="3" height="36" rx="1.5" fill="#79C0FF" opacity="0.92"/>
+      <text x="14" y="21" fill="#8B949E" font-family="'JetBrains Mono', Consolas, monospace" font-size="9.5" letter-spacing="0.08em">RELEASES SHIPPED</text>
+      <text x="14" y="42" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="19.5" font-weight="700">22</text>
+      <text x="14" y="54" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="9.8">Across 3 tools · 4 PRs</text>
+    </g>
+    <g transform="translate(242, 126)">
+      <rect width="206" height="60" rx="10" fill="#111824" stroke="#1D2635" stroke-width="1"/>
+      <rect x="0" y="12" width="3" height="36" rx="1.5" fill="#2F81F7" opacity="0.92"/>
+      <text x="14" y="21" fill="#8B949E" font-family="'JetBrains Mono', Consolas, monospace" font-size="9.5" letter-spacing="0.08em">ACTIVE DAYS (1Y)</text>
+      <text x="14" y="42" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="19.5" font-weight="700">81</text>
+      <text x="14" y="54" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="9.8">Best streak: 39d</text>
+    </g>
+
+  <!-- Right panel header -->
+  <g transform="translate(508, 34)">
+    <text x="0" y="0" fill="#F0F6FC" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="12" font-weight="700" letter-spacing="0.08em">CODE LANGUAGES</text>
+    <text x="424" y="0" text-anchor="end" fill="#8B949E" font-family="'JetBrains Mono', Consolas, monospace" font-size="10">SOURCE SHARE</text>
+  </g>
+
+  <!-- Animated language bar -->
+  <rect x="508.0" y="66.0" width="424.0" height="11.0" rx="5.5" fill="#1A2230"/>
+  <g clip-path="url(#lang-bar-clip-dark)">
+      <rect x="508.00" y="66.0" width="189.95" height="11.0" fill="#3178C6"/>
+      <rect x="697.95" y="66.0" width="128.47" height="11.0" fill="#3572A5"/>
+      <rect x="826.42" y="66.0" width="73.78" height="11.0" fill="#F1E05A"/>
+      <rect x="900.20" y="66.0" width="12.72" height="11.0" fill="#F34B7D"/>
+      <rect x="912.92" y="66.0" width="8.06" height="11.0" fill="#563D7C"/>
+      <rect x="920.98" y="66.0" width="11.02" height="11.0" fill="#8B949E"/>
+      <rect x="420" y="66.0" width="88" height="11.0" fill="url(#bar-shimmer-dark)">
+        <animate attributeName="x" values="420;940" dur="3.8s" repeatCount="indefinite"/>
+      </rect>
+  </g>
+
+  <!-- Language legend -->
+    <g transform="translate(508, 104)">
+      <circle cx="5" cy="-4" r="4.3" fill="#3178C6"/>
+      <text x="17" y="0" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="600">TypeScript</text>
+      <text x="196" y="0" text-anchor="end" fill="#8B949E" font-family="'JetBrains Mono', Consolas, monospace" font-size="11.5">44.8%</text>
+    </g>
+    <g transform="translate(726, 104)">
+      <circle cx="5" cy="-4" r="4.3" fill="#3572A5"/>
+      <text x="17" y="0" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="600">Python</text>
+      <text x="196" y="0" text-anchor="end" fill="#8B949E" font-family="'JetBrains Mono', Consolas, monospace" font-size="11.5">30.3%</text>
+    </g>
+    <g transform="translate(508, 131)">
+      <circle cx="5" cy="-4" r="4.3" fill="#F1E05A"/>
+      <text x="17" y="0" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="600">JavaScript</text>
+      <text x="196" y="0" text-anchor="end" fill="#8B949E" font-family="'JetBrains Mono', Consolas, monospace" font-size="11.5">17.4%</text>
+    </g>
+    <g transform="translate(726, 131)">
+      <circle cx="5" cy="-4" r="4.3" fill="#F34B7D"/>
+      <text x="17" y="0" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="600">C++</text>
+      <text x="196" y="0" text-anchor="end" fill="#8B949E" font-family="'JetBrains Mono', Consolas, monospace" font-size="11.5">3.0%</text>
+    </g>
+    <g transform="translate(508, 158)">
+      <circle cx="5" cy="-4" r="4.3" fill="#563D7C"/>
+      <text x="17" y="0" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="600">CSS</text>
+      <text x="196" y="0" text-anchor="end" fill="#8B949E" font-family="'JetBrains Mono', Consolas, monospace" font-size="11.5">1.9%</text>
+    </g>
+    <g transform="translate(726, 158)">
+      <circle cx="5" cy="-4" r="4.3" fill="#8B949E"/>
+      <text x="17" y="0" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="600">Other</text>
+      <text x="196" y="0" text-anchor="end" fill="#8B949E" font-family="'JetBrains Mono', Consolas, monospace" font-size="11.5">2.6%</text>
+    </g>
+
+  <!-- Subtle footnote -->
+  <text x="508" y="184" fill="#8B949E" font-family="'JetBrains Mono', Consolas, monospace" font-size="10">+ Jupyter Notebooks &amp; Markdown in Learning Vault</text>
+</svg>
